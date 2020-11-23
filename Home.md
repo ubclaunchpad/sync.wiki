@@ -1,6 +1,4 @@
-Welcome to the Sync wiki!
-
-# Links
+## Links
 
 * [Fathom Analytics](https://app.usefathom.com/share/lpvlowxe/sync.ubclaunchpad.com)
 
